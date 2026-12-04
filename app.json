@@ -1,0 +1,13 @@
+{
+  "status": true,
+  "app_server_status": true,
+  "app_status": true,
+  "app_beta_status": true,
+  "game_version": "1.0.2beta",
+  "data_url": "https://git.onyxlabs.cv/api/v4/projects/6/packages/generic/eastside-data/data-v7/files.zip",
+  "data_version": "10",
+  "data_size": 1368449175,
+  "data_sentinel": "SAMP/SAMP.ide",
+  "discord": "https://discord.gg/eastsidestories",
+  "data_patch_url": "https://git.onyxlabs.cv/api/v4/projects/6/packages/generic/eastside-data/patch-v1/samp-skins-323.zip"
+}
